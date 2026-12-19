@@ -1,0 +1,5 @@
+.env
+config.json
+digests/
+__pycache__/
+*.pyc

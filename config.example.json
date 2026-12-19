@@ -1,0 +1,8 @@
+{
+  "yesterday": true,
+  "hours_back": 24,
+  "detailed_chats": [
+    { "service": "groupme", "name": "Exact name of a busy GroupMe chat" },
+    { "service": "slack", "name": "name-of-a-busy-slack-channel" }
+  ]
+}
